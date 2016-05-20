@@ -35,7 +35,8 @@ html : input
              <ul>
                  <li>
                   <label for="userName">
-                   <input type="text" name="" id="userName" placeholder="아이디" />   <-id는 주민번호처럼 고유한 이름
+                   <input type="text" name="" id="userName" placeholder="아이디" />   
+                                              <-id는 주민번호처럼 고유한 이름
                   </label>
                  </li>
                  <li>
@@ -46,7 +47,7 @@ html : input
                  <li>
                      <label for="woman">성별</label>
                          <input type="radio" name="" id="woman"/> <label for="woman">여자</label>  
-                                                  <-name 값을 일정하게 넣어줘야 radio의 기능이 됨(단일선택!)
+                                             <-name 값을 일정하게 넣어줘야 radio의 기능이 됨(단일선택!)
                          <input type="radio" name="" id="man"/> <label for="man">남자</label>
                          <input type="radio" name="" id="bisexuality"/> <label for="bisexuality">양성</label>
                  </li>
