@@ -1,3 +1,4 @@
+````
 확장자.io
 input / output (입력과 출력) 
 html : input 
@@ -12,7 +13,8 @@ html : input
  / reset 폼의 내용 초기화 
  / file 파일 선택 및 업로드(디자인 변경 안됨)
 
-* <label for=""></label>
-* <fieldset>
+<label for=""></label>
+<fieldset>
      <legend></legend>
   </fieldset>
+````
