@@ -7,6 +7,7 @@
 * [[설치]]
 * [[emmet 설치]]
 * [[HTML로 작성하기]]
+* [[add-commit-push(sync)]]
 
 ## git
 
