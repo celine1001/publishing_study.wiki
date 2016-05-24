@@ -22,4 +22,4 @@
     <div class="unit4"></div>
 </body>
 ````
-tag의 부모는 body, body의 부모는 html, html의 부모는 브라우저 전체크기
+* tag의 부모는 body, body의 부모는 html, html의 부모는 브라우저 전체크기
