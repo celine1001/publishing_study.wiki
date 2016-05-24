@@ -1,3 +1,4 @@
+### border
 ````
 <head>
     <meta charset="UTF-8">
@@ -13,10 +14,20 @@
             border-width: 1px 2px 3px 4px;
             border-color: red green blue orange;
             border-style: dashed dotted double groove;
-            border-radius: 10px 20px 30px 40px;}   <-모서리를 둥글게
+            border-radius: 10px 20px 30px 40px;}   
+                  <-모서리를 둥글게/익스플로러9 이하에서는 구동하지 않음
     </style>
 </head>
 <body>
     <div class="box"></div>
 </body>
+````
+
+### margin
+````
+<style>
+  .box{height:1000px; width:1000px;
+       border:1px #F00 solid;
+       margin:0 auto;}   <-가운데 정렬됨(0 auto 0 auto)
+</style>
 ````
