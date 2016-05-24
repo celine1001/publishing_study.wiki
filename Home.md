@@ -30,7 +30,7 @@
 
 ## CSS
 
-* [[문법]]
+* [[문 법]]
 * [[boxmodel]]
 * [[border/margin]]
 * [[background]]
