@@ -38,7 +38,7 @@
 </body>
 ````
 
-*나이키
+* 나이키
 ````
 <style>
         div{border:1px #F00 solid; height:80px;}
@@ -57,6 +57,7 @@
         c</div>
 ````
 
+* 웹사이트 레이아웃
 ````
 <style type="text/css">
         div{border:1px #0F0 solid;}
