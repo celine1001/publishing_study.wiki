@@ -37,3 +37,21 @@
     </div>
 </body>
 ````
+
+````
+<style>
+        div{border:1px #F00 solid; height:80px;}
+        .left{width:100px; float:left;}
+        .center{margin:0 102px;}   <-오른쪽,왼쪽에 마진 생김
+        .right{width:100px; float:right;}
+    </style>
+</head>
+<body>
+    <div class="left">  
+        l</div>
+    <div class="right">   
+        r</div>   
+<-오른쪽으로 띄우기 위해 센터와 순서를 바꿈/센터가 가운데였으면 right을 오른쪽으로 띄우기 힘듬
+    <div class="center">
+        c</div>
+````
