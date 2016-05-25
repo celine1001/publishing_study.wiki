@@ -35,3 +35,5 @@
 * [[border/margin]]
 * [[background]]
 * [[attachment]]
+* [[overflow]]
+* [[float]]
