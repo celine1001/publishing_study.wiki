@@ -38,6 +38,7 @@
 </body>
 ````
 
+*나이키
 ````
 <style>
         div{border:1px #F00 solid; height:80px;}
@@ -54,4 +55,20 @@
 <-오른쪽으로 띄우기 위해 센터와 순서를 바꿈/센터가 가운데였으면 right을 오른쪽으로 띄우기 힘듬
     <div class="center">
         c</div>
+````
+
+````
+<style type="text/css">
+        div{border:1px #0F0 solid;}
+        .top{height:80px; margin-bottom:10px;}
+        .left{width:200px; height:400px; float:left;}
+        .contents{height:400px; margin-left:210px;}
+        .footer{height:80px; margin-top:10px;}
+    </style>
+</head>
+<body>
+    <div class="top">top</div>
+    <div class="left">left</div>
+    <div class="contents">contents</div>
+    <div class="footer">footer</div>
 ````
