@@ -37,3 +37,4 @@
 * [[attachment]]
 * [[overflow]]
 * [[float]]
+* [[selector]]
