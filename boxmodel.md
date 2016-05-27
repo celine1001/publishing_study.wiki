@@ -36,7 +36,8 @@
         .menu div{
             border:1px #F00 solid;
             width:auto; <-부모인 .menu의 크기를 따라서 350px이다
-            margin:20px;} <-width값이 절대값이나 상대값이었으면 한 쪽으로 쏠린다
+            margin:20px;} 
+            <-width값이 절대값이나 상대값이었으면 한 쪽으로 쏠린다/상자크기의 변화때문에
     </style>
 </head>
 <body>
