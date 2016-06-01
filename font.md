@@ -1,4 +1,6 @@
 * 글자에는 기본적으로 위로(4xp?) 아래로(3px?)의 여백이 존재하고 있다.
+
+`div.list{border:1px #F00 solid; font-size:30px; padding:6px 8px 5px 8px;}`
 * 기본설정: 16px / 12pt / 1em / 젠코딩에서 수식 넣고 ctrl+shift+y 하면 계산이됨
 
 ***
@@ -21,3 +23,4 @@ font-family
 * @font-face 새로운 폰트 정의하고 싶을 때(내서버에서 페이지를 받는 클라이언트한테 글씨체가 없어도 볼 수 있게끔)
 
 > 파폭에서 shift+F5 -> 스타일편집 -> 글씨체이름.css
+> `@import url(//fonts.googleapis.com/earlyaccess/hanna.css);`
