@@ -39,3 +39,4 @@
 * [[float]]
 * [[selector/entity]]
 * [[position]]
+* [[display]]
