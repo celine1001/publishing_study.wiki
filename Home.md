@@ -41,3 +41,4 @@
 * [[position]]
 * [[display]]
 * [[font]]
+* [[news접기]]
