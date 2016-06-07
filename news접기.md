@@ -17,7 +17,7 @@ inline-block은 width, height값이 먹으니까 좋음 / 원치 않는 여백�
 ### 하단 list-news
 
 > li의 개수가 많아지면 li개수의 width값 만큼 ul의 크기를 넓히고 ul의 부모 div에 overflow:hidden을 준다
-/ wrapper에 min-height 값을 같이 주는게 좋다
+/ ul의 부모-부모한테 min-height 값을 같이 주는게 좋다
 
 
 * `<a>` 링크 글씨들 날리는 방법
